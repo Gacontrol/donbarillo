@@ -2,23 +2,23 @@
   {
     "id": "titan",
     "title": "Titan",
-    "style": "Scott Buckley · grosses Orchester",
+    "style": "Scott Buckley Â· grosses Orchester",
     "role": "intro",
-    "seconds": 18,
-    "src": "/music/titan.mp3"
+    "seconds": 44,
+    "src": "/music/arena44.mp3"
   },
   {
     "id": "pressure",
     "title": "Der letzte Herzschlag",
-    "style": "Spannung · drei Stufen und Orchesterfinale",
+    "style": "Spannung Â· drei Stufen und Orchesterfinale",
     "role": "tension",
-    "seconds": 20,
-    "src": "/music/pressure20.mp3"
+    "seconds": 30,
+    "src": "/music/pressure30.mp3"
   },
   {
     "id": "north",
-    "title": "Über den Alpen",
-    "style": "Orchester · Hörner, Streicher und Pauken",
+    "title": "Ãœber den Alpen",
+    "style": "Orchester Â· HÃ¶rner, Streicher und Pauken",
     "role": "intro",
     "seconds": 18,
     "src": "/music/north.mp3"
@@ -26,7 +26,7 @@
   {
     "id": "sleigh",
     "title": "Schlittenfahrt",
-    "style": "Weihnachts-Swing · Klavier, Klarinette und Bass",
+    "style": "Weihnachts-Swing Â· Klavier, Klarinette und Bass",
     "role": "party",
     "seconds": 34,
     "src": "/music/sleigh.mp3"
@@ -34,7 +34,7 @@
   {
     "id": "lanterns",
     "title": "Lichter am See",
-    "style": "Winterballade · Harfe, Klavier und Streicher",
+    "style": "Winterballade Â· Harfe, Klavier und Streicher",
     "role": "party",
     "seconds": 41,
     "src": "/music/lanterns.mp3"
@@ -42,22 +42,22 @@
   {
     "id": "clock",
     "title": "Die letzte Spur",
-    "style": "Spannung · Pizzicato und Trommelwirbel",
+    "style": "Spannung Â· Pizzicato und Trommelwirbel",
     "role": "tension",
-    "seconds": 15,
-    "src": "/music/clock.mp3"
+    "seconds": 30,
+    "src": "/music/clock30.mp3"
   },
   {
     "id": "spy",
     "title": "Geheime Mission",
-    "style": "Agenten-Jazz · Bass und Vibrafon",
+    "style": "Agenten-Jazz Â· Bass und Vibrafon",
     "role": "tension",
-    "seconds": 15,
-    "src": "/music/spy.mp3"
+    "seconds": 30,
+    "src": "/music/spy30.mp3"
   },
   {
     "id": "fireside",
-    "title": "Am Cheminée",
+    "title": "Am CheminÃ©e",
     "style": "Ruhiges Klavier und Streicher",
     "role": "calm",
     "seconds": 40,
@@ -70,5 +70,205 @@
     "role": "victory",
     "seconds": 4,
     "src": "/music/victory.mp3"
+  },
+  {
+    "id": "orbit",
+    "role": "party",
+    "title": "Nachtschicht im Orbit",
+    "style": "Space Dance · Synthesizer und treibender Bass",
+    "seconds": 28,
+    "src": "/music/orbit.mp3"
+  },
+  {
+    "id": "stage0",
+    "title": "Katarakt nach Mitternacht",
+    "style": "Akustik · Instrumental",
+    "role": "calm",
+    "seconds": 37,
+    "src": "/music/stage0.mp3"
+  },
+  {
+    "id": "stage1",
+    "title": "Zuckerwatte",
+    "style": "Swing · Instrumental",
+    "role": "party",
+    "seconds": 31,
+    "src": "/music/stage1.mp3"
+  },
+  {
+    "id": "stage2",
+    "title": "Rheintal Express",
+    "style": "Filmorchester · Instrumental",
+    "role": "party",
+    "seconds": 33,
+    "src": "/music/stage2.mp3"
+  },
+  {
+    "id": "stage3",
+    "title": "Die letzte Gondel",
+    "style": "Akustik · Instrumental",
+    "role": "calm",
+    "seconds": 32,
+    "src": "/music/stage3.mp3"
+  },
+  {
+    "id": "stage4",
+    "title": "Alpenfunk",
+    "style": "Dance · Instrumental",
+    "role": "party",
+    "seconds": 34,
+    "src": "/music/stage4.mp3"
+  },
+  {
+    "id": "stage5",
+    "title": "Säntis im Abendrot",
+    "style": "Akustik · Instrumental",
+    "role": "calm",
+    "seconds": 36,
+    "src": "/music/stage5.mp3"
+  },
+  {
+    "id": "stage6",
+    "title": "Tanz im Schneegestöber",
+    "style": "Filmorchester · Instrumental",
+    "role": "party",
+    "seconds": 29,
+    "src": "/music/stage6.mp3"
+  },
+  {
+    "id": "stage7",
+    "title": "Pistenrausch",
+    "style": "Dance · Instrumental",
+    "role": "party",
+    "seconds": 27,
+    "src": "/music/stage7.mp3"
+  },
+  {
+    "id": "stage8",
+    "title": "Neylas Spaziergang",
+    "style": "Swing · Instrumental",
+    "role": "party",
+    "seconds": 35,
+    "src": "/music/stage8.mp3"
+  },
+  {
+    "id": "stage9",
+    "title": "Stardust Disco",
+    "style": "Dance · Instrumental",
+    "role": "party",
+    "seconds": 31,
+    "src": "/music/stage9.mp3"
+  },
+  {
+    "id": "stage10",
+    "title": "Winter am Bodensee",
+    "style": "Akustik · Instrumental",
+    "role": "calm",
+    "seconds": 33,
+    "src": "/music/stage10.mp3"
+  },
+  {
+    "id": "stage11",
+    "title": "Palmen aus Schoggi",
+    "style": "Swing · Instrumental",
+    "role": "party",
+    "seconds": 38,
+    "src": "/music/stage11.mp3"
+  },
+  {
+    "id": "stage12",
+    "title": "Die geheime Akte",
+    "style": "Swing · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage12.mp3"
+  },
+  {
+    "id": "stage13",
+    "title": "Krimi im Speisewagen",
+    "style": "Filmorchester · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage13.mp3"
+  },
+  {
+    "id": "stage14",
+    "title": "Tatort Fondue",
+    "style": "Akustik · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage14.mp3"
+  },
+  {
+    "id": "stage15",
+    "title": "Blaulicht am Pass",
+    "style": "Dance · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage15.mp3"
+  },
+  {
+    "id": "stage16",
+    "title": "Die letzte Spur im Schnee",
+    "style": "Akustik · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage16.mp3"
+  },
+  {
+    "id": "stage17",
+    "title": "Flucht über den Säntis",
+    "style": "Filmorchester · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage17.mp3"
+  },
+  {
+    "id": "stage18",
+    "title": "Poker mit dem Don",
+    "style": "Swing · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage18.mp3"
+  },
+  {
+    "id": "stage19",
+    "title": "Alarm im All",
+    "style": "Dance · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage19.mp3"
+  },
+  {
+    "id": "stage20",
+    "title": "Das goldene Los",
+    "style": "Swing · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage20.mp3"
+  },
+  {
+    "id": "stage21",
+    "title": "Vor dem Gipfel",
+    "style": "Filmorchester · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage21.mp3"
+  },
+  {
+    "id": "stage22",
+    "title": "Der falsche Fünfziger",
+    "style": "Akustik · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage22.mp3"
+  },
+  {
+    "id": "stage23",
+    "title": "Neon Tunnel",
+    "style": "Dance · Countdown",
+    "role": "tension",
+    "seconds": 30,
+    "src": "/music/stage23.mp3"
   }
 ]
