@@ -1,0 +1,74 @@
+[
+  {
+    "id": "titan",
+    "title": "Titan",
+    "style": "Scott Buckley · grosses Orchester",
+    "role": "intro",
+    "seconds": 18,
+    "src": "/music/titan.mp3"
+  },
+  {
+    "id": "pressure",
+    "title": "Der letzte Herzschlag",
+    "style": "Spannung · drei Stufen und Orchesterfinale",
+    "role": "tension",
+    "seconds": 20,
+    "src": "/music/pressure20.mp3"
+  },
+  {
+    "id": "north",
+    "title": "Über den Alpen",
+    "style": "Orchester · Hörner, Streicher und Pauken",
+    "role": "intro",
+    "seconds": 18,
+    "src": "/music/north.mp3"
+  },
+  {
+    "id": "sleigh",
+    "title": "Schlittenfahrt",
+    "style": "Weihnachts-Swing · Klavier, Klarinette und Bass",
+    "role": "party",
+    "seconds": 34,
+    "src": "/music/sleigh.mp3"
+  },
+  {
+    "id": "lanterns",
+    "title": "Lichter am See",
+    "style": "Winterballade · Harfe, Klavier und Streicher",
+    "role": "party",
+    "seconds": 41,
+    "src": "/music/lanterns.mp3"
+  },
+  {
+    "id": "clock",
+    "title": "Die letzte Spur",
+    "style": "Spannung · Pizzicato und Trommelwirbel",
+    "role": "tension",
+    "seconds": 15,
+    "src": "/music/clock.mp3"
+  },
+  {
+    "id": "spy",
+    "title": "Geheime Mission",
+    "style": "Agenten-Jazz · Bass und Vibrafon",
+    "role": "tension",
+    "seconds": 15,
+    "src": "/music/spy.mp3"
+  },
+  {
+    "id": "fireside",
+    "title": "Am Cheminée",
+    "style": "Ruhiges Klavier und Streicher",
+    "role": "calm",
+    "seconds": 40,
+    "src": "/music/fireside.mp3"
+  },
+  {
+    "id": "victory",
+    "title": "Goldener Pokal",
+    "style": "Festliche Orchesterfanfare",
+    "role": "victory",
+    "seconds": 4,
+    "src": "/music/victory.mp3"
+  }
+]
